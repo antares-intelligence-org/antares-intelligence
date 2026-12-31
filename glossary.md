@@ -20,7 +20,7 @@ Repository: [antares-intelligence-org/antares-atrium](https://github.com/antares
 
 ### Antares Core (Antares)
 
-An open-source NGSI-LD context broker written in Rust. It runs as a single binary with no database server, keeps current state and history, and uses [Scorpio](https://antares-intelligence.org/glossary/#scorpio) as its behavioral reference. It's a working prototype with no release yet.
+An open-source NGSI-LD context broker written in Rust. It runs as a single binary with no database server, keeps current state and history, and uses [Scorpio](https://antares-intelligence.org/glossary/#scorpio) as its behavioral reference. It's a working prototype with preview v0.1.0 available.
 
 Repository: [antares-intelligence-org/antares-core](https://github.com/antares-intelligence-org/antares-core).
 

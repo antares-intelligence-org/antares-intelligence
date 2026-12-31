@@ -26,7 +26,7 @@ Yes. The projects are licensed under the Apache License 2.0, so you can use, cha
 
 ### Is Antares Core ready for production?
 
-No. Antares Core is a working prototype with no release yet. There is no released version number and no published binaries, and no platform is listed as supported until it has been verified.
+No. Antares Core v0.1.0 is a working prototype preview with a published Linux x86-64 binary. It is not production-ready.
 
 ### How is Antares Core different from Scorpio?
 

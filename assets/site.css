@@ -378,6 +378,10 @@ code { font: 500 0.9em/1 var(--font-mono); color: var(--text-strong); }
 @media (max-width: 1023px) {
   .cards { grid-template-columns: minmax(0, 1fr); max-width: 640px; }
 }
+@media (max-width: 480px) {
+  .masthead .wrap { flex-wrap: wrap; gap: 8px; }
+  .nav { flex-wrap: wrap; }
+}
 @media (max-width: 819px) {
   :root { --gutter: 16px; --section: 64px; }
   .brand img { height: 46px; }
