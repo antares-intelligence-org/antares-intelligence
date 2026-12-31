@@ -157,3 +157,7 @@ A research site and a sponsor each keep their own vocabulary. They agree on a ve
 **NGSI-LD federation.** First, agree the vocabulary: Site Stinger references the approved sponsor `@context` version only. Second, request approved evidence: Site Stinger retrieves and maps approved data locally. Third, evidence and receipt: NGSI-LD evidence travels with its receipt, with no access to either private graph.
 
 **The receipt.** Source reference, context version, mapping version, release authority, and release time. A new sponsor context version is a new approval, not a silent change to what the site sends.
+
+## Reference examples
+
+[Watch and run the Antares Core reference examples](https://antares-intelligence.org/examples/).
