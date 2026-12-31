@@ -444,7 +444,7 @@ Source: https://antares-intelligence.org/examples/
 
 # Reference examples
 
-Antares Core is a context broker that keeps current state and history. These examples show it working alongside tools that retain their own responsibilities. Both use synthetic data, pinned releases, and local loopback services.
+Antares Core is a context broker that keeps current state and history. These examples show it working alongside tools that retain their own responsibilities. All use synthetic data, pinned releases, and local loopback services.
 
 ## OpenRig and Antares Core
 
@@ -466,4 +466,14 @@ Two synthetic terminal seats, not authenticated live agents. History completenes
 
 No model calls, no Caveman proxy patch, no claim about measured billing or model-quality equivalence. No promise of audit acceptance or regulatory compliance. Retention and authorization policies apply.
 
-Both examples use the [Antares Core v0.1.0 preview](https://github.com/antares-intelligence-org/antares-core/releases/tag/v0.1.0).
+## OpenTelemetry and Antares Core
+
+- **Problem:** A successful span does not by itself establish whether an application state changed. Trace sampling or missing telemetry can remove part of the operational history.
+- **Experiment:** Real OpenTelemetry SDK 1.46.2 and Collector 0.167.0. Two successful tool spans, one proposed and one executed change; actual before/after digests distinguish the outcomes. One deliberately unsampled trace has a retained metadata receipt, while an intentionally omitted terminal receipt is unknown. Seven initial receipts survive restart; conflicting identity returns HTTP 400, an unavailable broker returns HTTP 503, explicit resubmission yields eight final receipts. No raw payloads or model calls.
+- [Watch the recorded proof](https://antares-intelligence.org/examples/media/opentelemetry.mp4)
+- [Run the example](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/opentelemetry)
+- [Inspect the run evidence](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/opentelemetry/evidence)
+
+Application-declared observations, not cryptographic attestation, complete history, automatic delivery, or regulatory compliance. Related [OpenTelemetry discussion #402](https://github.com/open-telemetry/semantic-conventions-genai/issues/402).
+
+All three examples use the [Antares Core v0.1.0 preview](https://github.com/antares-intelligence-org/antares-core/releases/tag/v0.1.0).
