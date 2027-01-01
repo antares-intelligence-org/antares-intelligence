@@ -1,6 +1,6 @@
 # Antares Intelligence
 
-> Antares Intelligence is a family of three open-source projects for sharing context data under the ETSI NGSI-LD standard. Antares Core is an NGSI-LD context broker written in Rust that runs as a single binary with no database server (working prototype, preview v0.1.0 available). Antares-Atrium governs what each partner may share and receive (in design). Antares-Stinger translates approved data between source systems and NGSI-LD (in design). Each organization keeps its own systems, vocabulary, and records; what crosses the boundary is the approved signal and a receipt.
+> Antares Intelligence is a family of three open-source projects for sharing context data under the ETSI NGSI-LD standard. Antares Core is an NGSI-LD context broker written in Rust that runs as a single binary with no database server (working prototype, preview v0.1.0 available). Antares-Atrium governs what each partner may share and receive (in development). Antares-Stinger translates approved data between source systems and NGSI-LD (in development). Each organization keeps its own systems, vocabulary, and records; what crosses the boundary is the approved signal and a receipt.
 
 Facts an agent should get right:
 
@@ -21,8 +21,8 @@ Facts an agent should get right:
 ## Projects
 
 - [Antares Core](https://github.com/antares-intelligence-org/antares-core): NGSI-LD context broker in Rust. Working prototype.
-- [Antares-Atrium](https://github.com/antares-intelligence-org/antares-atrium): governance layer for NGSI-LD sharing. In design.
-- [Antares-Stinger](https://github.com/antares-intelligence-org/antares-stinger): interface translator between source systems and NGSI-LD. In design.
+- [Antares-Atrium](https://github.com/antares-intelligence-org/antares-atrium): governance layer for NGSI-LD sharing. In development.
+- [Antares-Stinger](https://github.com/antares-intelligence-org/antares-stinger): interface translator between source systems and NGSI-LD. In development.
 - [Ecosystem repository](https://github.com/antares-intelligence-org/antares-intelligence): shared documentation, brand files, and contributing guide.
 
 ## Optional
@@ -74,7 +74,7 @@ An NGSI-LD context broker that keeps current state and history. It lets systems 
 
 ### Antares-Atrium
 
-Planned
+In progress
 
 Governance
 
@@ -84,7 +84,7 @@ Controls what each partner may share and receive, approves the vocabulary versio
 
 ### Antares-Stinger
 
-Planned
+In progress
 
 Interface Translator
 
@@ -96,7 +96,7 @@ Stinger translates approved data between source systems and NGSI-LD. It can link
 
 Every organization already runs systems it trusts, in a vocabulary it chose. Antares doesn't ask anyone to replace those systems or pour their records into a shared database. Each organization keeps its own graph in Antares Core, decides in Atrium what it will share, and lets Stinger translate the approved part into NGSI-LD. What crosses the boundary is the signal and a receipt that says where it came from, who approved it, and when. The five whiteboards below walk that pattern through five industries.
 
-Antares-Atrium and Antares-Stinger are still planned, so the boards show how the projects are designed to work together, not features you can run today.
+Antares-Atrium and Antares-Stinger are in development, so the boards show how the projects are designed to work together, not features you can run today.
 
 ![Whiteboard diagram, Will the right stock be on the dock for the delivery? The full text is below.](https://antares-intelligence.org/assets/boards/board-1-supply-chain.jpg)
 
@@ -218,7 +218,7 @@ See also [JSON-LD](https://antares-intelligence.org/glossary/#json-ld), [Antares
 
 ### Antares-Atrium (Antares)
 
-The governance layer of the Antares family. Atrium controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed. It's in design and has not been released.
+The governance layer of the Antares family. Atrium controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed. It's in development and has not been released.
 
 Repository: [antares-intelligence-org/antares-atrium](https://github.com/antares-intelligence-org/antares-atrium).
 
@@ -230,7 +230,7 @@ Repository: [antares-intelligence-org/antares-core](https://github.com/antares-i
 
 ### Antares-Stinger (Antares)
 
-The interface translator of the Antares family. Stinger translates approved data between source systems and NGSI-LD, so it can link an ERP, an existing IoT gateway, or a partner system, and it holds updates locally when the network goes down. It's in design and has not been released.
+The interface translator of the Antares family. Stinger translates approved data between source systems and NGSI-LD, so it can link an ERP, an existing IoT gateway, or a partner system, and it holds updates locally when the network goes down. It's in development and has not been released.
 
 Repository: [antares-intelligence-org/antares-stinger](https://github.com/antares-intelligence-org/antares-stinger).
 
@@ -390,7 +390,7 @@ By default the prototype listens on `0.0.0.0:1026`, the same default port the Or
 
 ### Can I use Antares-Atrium or Antares-Stinger today?
 
-Not yet. Both are in design and have not been released. The homepage scenarios show how they are designed to work, not features you can run today.
+Not yet. Both are in development and have not been released. The homepage scenarios show how they are designed to work, not features you can run today.
 
 ### What will Antares-Atrium do?
 

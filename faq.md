@@ -52,7 +52,7 @@ By default the prototype listens on `0.0.0.0:1026`, the same default port the Or
 
 ### Can I use Antares-Atrium or Antares-Stinger today?
 
-Not yet. Both are in design and have not been released. The homepage scenarios show how they are designed to work, not features you can run today.
+Not yet. Both are in development and have not been released. The homepage scenarios show how they are designed to work, not features you can run today.
 
 ### What will Antares-Atrium do?
 

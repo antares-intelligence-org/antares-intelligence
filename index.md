@@ -38,7 +38,7 @@ An NGSI-LD context broker that keeps current state and history. It lets systems 
 
 ### Antares-Atrium
 
-Planned
+In progress
 
 Governance
 
@@ -48,7 +48,7 @@ Controls what each partner may share and receive, approves the vocabulary versio
 
 ### Antares-Stinger
 
-Planned
+In progress
 
 Interface Translator
 
@@ -60,7 +60,7 @@ Stinger translates approved data between source systems and NGSI-LD. It can link
 
 Every organization already runs systems it trusts, in a vocabulary it chose. Antares doesn't ask anyone to replace those systems or pour their records into a shared database. Each organization keeps its own graph in Antares Core, decides in Atrium what it will share, and lets Stinger translate the approved part into NGSI-LD. What crosses the boundary is the signal and a receipt that says where it came from, who approved it, and when. The five whiteboards below walk that pattern through five industries.
 
-Antares-Atrium and Antares-Stinger are still planned, so the boards show how the projects are designed to work together, not features you can run today.
+Antares-Atrium and Antares-Stinger are in development, so the boards show how the projects are designed to work together, not features you can run today.
 
 ![Whiteboard diagram, Will the right stock be on the dock for the delivery? The full text is below.](https://antares-intelligence.org/assets/boards/board-1-supply-chain.jpg)
 
