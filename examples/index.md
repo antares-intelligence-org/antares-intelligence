@@ -32,4 +32,14 @@ No model calls, no Caveman proxy patch, no claim about measured billing or model
 
 Application-declared observations, not cryptographic attestation, complete history, automatic delivery, or regulatory compliance. Related [OpenTelemetry discussion #402](https://github.com/open-telemetry/semantic-conventions-genai/issues/402).
 
-All three examples use the [Antares Core v0.1.0 preview](https://github.com/antares-intelligence-org/antares-core/releases/tag/v0.1.0).
+## OpenStudyBuilder and Antares Core
+
+- **Problem:** Downstream consumers need the exact terminology they relied on before a correction.
+- **Experiment:** 10 actual OSB v2.13.0 source-query checks against a minimal synthetic Neo4j Community graph, followed by 12 live Antares Core replay checks from the captured rows. Exact prior/current records, nulls, filters, pagination, replay and restart readback.
+- [Watch the recorded proof](https://antares-intelligence.org/examples/media/osb-metadata.mp4)
+- [Run the example](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/osb-metadata)
+- [Inspect the capture and live replay evidence](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/osb-metadata/evidence)
+
+Public reproduction replays captured synthetic rows; it does not rerun native OSB, replace Neo4j, prove writes or regulatory compliance, or imply endorsement.
+
+All four examples use the [Antares Core v0.1.0 preview](https://github.com/antares-intelligence-org/antares-core/releases/tag/v0.1.0).
