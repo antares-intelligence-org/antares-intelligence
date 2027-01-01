@@ -14,7 +14,7 @@ See also [JSON-LD](https://antares-intelligence.org/glossary/#json-ld), [Antares
 
 ### Antares-Atrium (Antares)
 
-The governance layer of the Antares family. Atrium controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed. It's in design and has not been released.
+The governance layer of the Antares family. Atrium controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed. It's in development and has not been released.
 
 Repository: [antares-intelligence-org/antares-atrium](https://github.com/antares-intelligence-org/antares-atrium).
 
@@ -26,7 +26,7 @@ Repository: [antares-intelligence-org/antares-core](https://github.com/antares-i
 
 ### Antares-Stinger (Antares)
 
-The interface translator of the Antares family. Stinger translates approved data between source systems and NGSI-LD, so it can link an ERP, an existing IoT gateway, or a partner system, and it holds updates locally when the network goes down. It's in design and has not been released.
+The interface translator of the Antares family. Stinger translates approved data between source systems and NGSI-LD, so it can link an ERP, an existing IoT gateway, or a partner system, and it holds updates locally when the network goes down. It's in development and has not been released.
 
 Repository: [antares-intelligence-org/antares-stinger](https://github.com/antares-intelligence-org/antares-stinger).
 

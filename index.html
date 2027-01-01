@@ -60,20 +60,20 @@
     {
       "@type": "SoftwareSourceCode",
       "name": "Antares-Atrium",
-      "description": "Governance layer for NGSI-LD sharing: controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed. In design.",
+      "description": "Governance layer for NGSI-LD sharing: controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed. In development.",
       "codeRepository": "https://github.com/antares-intelligence-org/antares-atrium",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "creativeWorkStatus": "Planned",
+      "creativeWorkStatus": "In progress",
       "publisher": { "@id": "https://antares-intelligence.org/#organization" }
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "Antares-Stinger",
-      "description": "Interface translator that maps approved data between source systems and NGSI-LD and holds updates locally when the network goes down. In design.",
+      "description": "Interface translator that maps approved data between source systems and NGSI-LD and holds updates locally when the network goes down. In development.",
       "codeRepository": "https://github.com/antares-intelligence-org/antares-stinger",
       "programmingLanguage": "Rust",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "creativeWorkStatus": "Planned",
+      "creativeWorkStatus": "In progress",
       "publisher": { "@id": "https://antares-intelligence.org/#organization" }
     }
   ]
@@ -161,7 +161,7 @@
       <li class="card">
         <div class="card-top">
           <h3>Antares-Atrium</h3>
-          <span class="badge"><svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Planned</span>
+          <span class="badge badge--progress"><svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 .75a4.25 4.25 0 0 1 0 8.5z" fill="currentColor"/></svg>In progress</span>
         </div>
         <p class="role">Governance</p>
         <p class="desc">Controls what each partner may share and receive, approves the vocabulary version in use, and lets subscribers replay what they missed.</p>
@@ -170,7 +170,7 @@
       <li class="card">
         <div class="card-top">
           <h3>Antares-Stinger</h3>
-          <span class="badge"><svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Planned</span>
+          <span class="badge badge--progress"><svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 .75a4.25 4.25 0 0 1 0 8.5z" fill="currentColor"/></svg>In progress</span>
         </div>
         <p class="role">Interface Translator</p>
         <p class="desc">Stinger translates approved data between source systems and NGSI-LD. It can link an ERP, an existing IoT gateway, or a partner system, and hold updates locally when the network goes down.</p>
@@ -184,7 +184,7 @@
       <h2 id="fit-title">How the pieces fit</h2>
       <div class="fit-intro">
         <p>Every organization already runs systems it trusts, in a vocabulary it chose. Antares doesn't ask anyone to replace those systems or pour their records into a shared database. Each organization keeps its own graph in Antares Core, decides in Atrium what it will share, and lets Stinger translate the approved part into NGSI-LD. What crosses the boundary is the signal and a receipt that says where it came from, who approved it, and when. The five whiteboards below walk that pattern through five industries.</p>
-        <p class="fit-note">Antares-Atrium and Antares-Stinger are still planned, so the boards show how the projects are designed to work together, not features you can run today.</p>
+        <p class="fit-note">Antares-Atrium and Antares-Stinger are in development, so the boards show how the projects are designed to work together, not features you can run today.</p>
       </div>
     </div>
 

@@ -1,6 +1,6 @@
 # Antares Intelligence
 
-> Antares Intelligence is a family of three open-source projects for sharing context data under the ETSI NGSI-LD standard. Antares Core is an NGSI-LD context broker written in Rust that runs as a single binary with no database server (working prototype, preview v0.1.0 available). Antares-Atrium governs what each partner may share and receive (in design). Antares-Stinger translates approved data between source systems and NGSI-LD (in design). Each organization keeps its own systems, vocabulary, and records; what crosses the boundary is the approved signal and a receipt.
+> Antares Intelligence is a family of three open-source projects for sharing context data under the ETSI NGSI-LD standard. Antares Core is an NGSI-LD context broker written in Rust that runs as a single binary with no database server (working prototype, preview v0.1.0 available). Antares-Atrium governs what each partner may share and receive (in development). Antares-Stinger translates approved data between source systems and NGSI-LD (in development). Each organization keeps its own systems, vocabulary, and records; what crosses the boundary is the approved signal and a receipt.
 
 Facts an agent should get right:
 
@@ -21,8 +21,8 @@ Facts an agent should get right:
 ## Projects
 
 - [Antares Core](https://github.com/antares-intelligence-org/antares-core): NGSI-LD context broker in Rust. Working prototype.
-- [Antares-Atrium](https://github.com/antares-intelligence-org/antares-atrium): governance layer for NGSI-LD sharing. In design.
-- [Antares-Stinger](https://github.com/antares-intelligence-org/antares-stinger): interface translator between source systems and NGSI-LD. In design.
+- [Antares-Atrium](https://github.com/antares-intelligence-org/antares-atrium): governance layer for NGSI-LD sharing. In development.
+- [Antares-Stinger](https://github.com/antares-intelligence-org/antares-stinger): interface translator between source systems and NGSI-LD. In development.
 - [Ecosystem repository](https://github.com/antares-intelligence-org/antares-intelligence): shared documentation, brand files, and contributing guide.
 
 ## Optional
