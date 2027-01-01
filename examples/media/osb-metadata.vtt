@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.660
+OpenStudyBuilder manages versioned
+terminology. Downstream consumers need the
+
+00:00:04.660 --> 00:00:07.672
+meaning used for a study, not just the
+latest label.
+
+00:00:08.158 --> 00:00:12.928
+We ran ten actual source-query checks
+against a synthetic Neo4j graph and
+
+00:00:12.928 --> 00:00:14.234
+captured exact rows.
+
+00:00:16.158 --> 00:00:20.568
+The same term had an original label in
+version one, and a revised label in
+
+00:00:20.568 --> 00:00:21.283
+version two.
+
+00:00:24.158 --> 00:00:28.578
+An external adapter preserved both
+snapshots with digests and version links
+
+00:00:28.578 --> 00:00:30.877
+in Antares Core. They survived restart.
+
+00:00:32.158 --> 00:00:36.574
+The separate downstream replay passed
+twelve checks without running Neo4j. The
+
+00:00:36.574 --> 00:00:38.896
+earlier source-query baseline passed ten.
+
+00:00:40.158 --> 00:00:45.634
+This proves a selected read path, not a
+Neo4j or OpenStudyBuilder replacement.
+
+00:00:45.634 --> 00:00:47.530
+Source data policies apply.

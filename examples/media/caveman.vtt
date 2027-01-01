@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:05.043
+Agents repeat long tool results, consuming
+context and compute. But what evidence
+
+00:00:05.043 --> 00:00:07.674
+supported the decision when an auditor
+asks?
+
+00:00:08.200 --> 00:00:12.939
+Caveman reduced a large synthetic log to a
+tiny projection, and recovered the
+
+00:00:12.939 --> 00:00:13.986
+original exactly.
+
+00:00:16.200 --> 00:00:21.179
+In one reproduced deduplication issue, a
+revocation changed while the long log did
+
+00:00:21.179 --> 00:00:23.243
+not. The changed fact was omitted.
+
+00:00:24.200 --> 00:00:28.460
+What was actually supplied? The original
+source digests differed, but the
+
+00:00:28.460 --> 00:00:29.978
+deduplication key matched.
+
+00:00:32.200 --> 00:00:36.785
+An application guard compares the whole
+result and rejects the false duplicate.
+
+00:00:36.785 --> 00:00:39.571
+Antares Core records selected evidence
+metadata.
+
+00:00:40.200 --> 00:00:45.101
+After session deletion, native recovery
+returned an error. Antares Core retained
+
+00:00:45.101 --> 00:00:47.674
+six receipts, not the deleted source text.
+
+00:00:48.200 --> 00:00:52.635
+This is a complementary pattern, not an
+audit guarantee or a Caveman patch.
+
+00:00:52.635 --> 00:00:54.291
+Retention rules still apply.

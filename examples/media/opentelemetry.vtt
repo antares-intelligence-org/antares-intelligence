@@ -1,0 +1,48 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.854
+OpenTelemetry makes activity observable.
+Two successful tool spans can mean very
+
+00:00:04.854 --> 00:00:07.704
+different things: a proposal or an actual
+change.
+
+00:00:08.200 --> 00:00:13.059
+Keep spans for operations. Antares Core
+records selected state digests and
+
+00:00:13.059 --> 00:00:15.554
+outcomes, complementing the Collector.
+
+00:00:16.200 --> 00:00:21.217
+In our synthetic run, both spans report
+success. The first state digest stayed
+
+00:00:21.217 --> 00:00:25.463
+unchanged. The second changed, and its
+receipt recorded execution.
+
+00:00:26.200 --> 00:00:31.094
+An unsampled trace still had its evidence
+receipt. A successful fourth trace had no
+
+00:00:31.094 --> 00:00:33.865
+terminal receipt, so its outcome stays
+unknown.
+
+00:00:35.200 --> 00:00:39.125
+Identical replay added nothing.
+Conflicting metadata was rejected. An
+
+00:00:39.125 --> 00:00:43.675
+unavailable broker returned an error until
+explicit resubmission after recovery.
+
+00:00:44.200 --> 00:00:48.574
+Eight receipts were retained in this
+synthetic test. No guarantee of complete
+
+00:00:48.574 --> 00:00:51.698
+history, automatic delivery, attestation
+or compliance.

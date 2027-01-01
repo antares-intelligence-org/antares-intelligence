@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.600
+A retry means code ran again, not
+necessarily another business action. The
+
+00:00:04.600 --> 00:00:06.918
+evidence should tell us the difference.
+
+00:00:08.200 --> 00:00:13.354
+We use the native Trigger.dev retry
+helper, a local effect store, and Antares
+
+00:00:13.354 --> 00:00:14.291
+Core receipts.
+
+00:00:15.200 --> 00:00:20.078
+The first attempt commits one actual state
+mutation, records its effect receipt, and
+
+00:00:20.078 --> 00:00:21.937
+throws before terminal evidence.
+
+00:00:23.200 --> 00:00:27.989
+The SDK retries. The operation key
+prevents another mutation, so the receipt
+
+00:00:27.989 --> 00:00:30.258
+records replay without a new effect.
+
+00:00:31.200 --> 00:00:35.898
+A separate operation commits without
+terminal evidence. Its terminal outcome
+
+00:00:35.898 --> 00:00:38.555
+remains unknown. We do not invent a
+result.
+
+00:00:39.200 --> 00:00:43.435
+Six exact receipts survived restart.
+Sixteen assertions passed, and five
+
+00:00:43.435 --> 00:00:46.258
+deliberately broken variants failed as
+expected.
+
+00:00:47.200 --> 00:00:52.363
+This is a local SDK witness, not a hosted
+scheduler, signed receipt, or exactly-once
+
+00:00:52.363 --> 00:00:52.978
+guarantee.
