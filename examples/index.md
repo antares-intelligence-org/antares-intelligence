@@ -2,6 +2,19 @@
 
 Antares Core is a context broker that keeps current state and history. These examples show it working alongside tools that retain their own responsibilities. All use synthetic data, pinned releases, and local loopback services.
 
+## Example catalog
+
+Six runnable examples, all experimental and versioned 0.1.0-preview in the [antares-core-examples repository](https://github.com/antares-intelligence-org/antares-core-examples).
+
+| Example | Status | Version | Source |
+|---|---|---|---|
+| OpenRig to Antares Core evidence | experimental | 0.1.0-preview | [examples/openrig](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/openrig) |
+| Caveman context compression evidence | experimental | 0.1.0-preview | [examples/caveman](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/caveman) |
+| OpenTelemetry evidence store | experimental | 0.1.0-preview | [examples/opentelemetry](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/opentelemetry) |
+| OpenStudyBuilder metadata portability | experimental | 0.1.0-preview | [examples/osb-metadata](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/osb-metadata) |
+| Trigger.dev SDK evidence receipts | experimental | 0.1.0-preview | [examples/trigger-dev](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/trigger-dev) |
+| Temporal history progressive disclosure | experimental | 0.1.0-preview | [examples/temporal](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/temporal) |
+
 ## OpenRig and Antares Core
 
 - **Problem:** A queue closure is not proof of a successful outcome, authenticated teammate, or complete history.
