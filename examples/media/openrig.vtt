@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.814
+OpenRig coordinates agent work. But a
+queue marked done cannot prove successful
+
+00:00:04.814 --> 00:00:06.274
+work or complete history.
+
+00:00:08.200 --> 00:00:12.559
+In this synthetic two-seat test, three
+real queue transitions were recorded as
+
+00:00:12.559 --> 00:00:14.291
+typed receipts in Antares Core.
+
+00:00:16.200 --> 00:00:20.363
+The recorded evidence view shows
+twenty-four retained telemetry receipts,
+
+00:00:20.363 --> 00:00:23.556
+two coverage receipts, and unknown history
+completeness.
+
+00:00:24.200 --> 00:00:28.925
+An explicit source-time cutoff returns
+fifteen of twenty-four retained records.
+
+00:00:28.925 --> 00:00:31.258
+Source and broker time remain distinct.
+
+00:00:32.200 --> 00:00:36.738
+Restarting a copied checkpoint preserves
+all twenty-four retained receipts and
+
+00:00:36.738 --> 00:00:39.239
+records a new gap. History remains
+unknown.
+
+00:00:40.200 --> 00:00:45.082
+Replay left evidence entities unchanged.
+The read-only provider rejected writes. No
+
+00:00:45.082 --> 00:00:47.258
+complete history or compliance claim.

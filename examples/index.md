@@ -42,4 +42,24 @@ Application-declared observations, not cryptographic attestation, complete histo
 
 Public reproduction replays captured synthetic rows; it does not rerun native OSB, replace Neo4j, prove writes or regulatory compliance, or imply endorsement.
 
-All four examples use the [Antares Core v0.1.0 preview](https://github.com/antares-intelligence-org/antares-core/releases/tag/v0.1.0).
+## Trigger.dev and Antares Core
+
+- **Problem:** A retry is not proof of a second action.
+- **Experiment:** Trigger.dev handles retrying work. Antares Core can retain selected application observations that distinguish a repeated callback from a second mutation. 16 runtime assertions and five negative controls passed after a fresh public dependency install. A unique operation key caused the second callback to apply no additional mutation. Six metadata receipts survived a broker restart. Conflicting delivery was refused, and absent terminal evidence remained unknown despite a separately observed local mutation.
+- [Watch the 55-second walkthrough](https://antares-intelligence.org/examples/media/trigger-dev.mp4)
+- [Run the example](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/trigger-dev)
+- [Inspect the evidence](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/trigger-dev/evidence)
+
+Synthetic native SDK retry helper, not actual hosted or self-hosted scheduler execution. Not signed receipts, platform attestation, complete coverage, exactly-once semantics, or cross-store atomicity.
+
+## Temporal and Antares Core
+
+- **Problem:** See the business outcome and the evidence behind it.
+- **Experiment:** Temporal keeps native Event History. A separate projection can focus attention on business-level events and reveal detail as needed while keeping failed auxiliary work visible. Two completed native workflows: one approved synthetic local effect and one declined. All 52 rendered native event details and five separate receipt details match source artifacts; 19 browser drill-down links tested. Two successful auxiliary activities collapsed by default and two handled failures stayed visible. Five exact Antares Core receipts survived restart; native history remained unchanged.
+- [Watch the 51-second walkthrough](https://antares-intelligence.org/examples/media/temporal.mp4)
+- [Run the example](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/temporal)
+- [Inspect the evidence](https://github.com/antares-intelligence-org/antares-core-examples/tree/main/examples/temporal/evidence)
+
+Completed synthetic histories only. Not native Temporal UI integration, live monitoring, an approval system, signed evidence, cross-store atomicity or production compliance.
+
+All six examples use the [Antares Core v0.1.0 preview](https://github.com/antares-intelligence-org/antares-core/releases/tag/v0.1.0).

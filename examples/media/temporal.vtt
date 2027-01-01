@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.804
+A completed workflow can conceal auxiliary
+failure. Temporal keeps full Event
+
+00:00:04.804 --> 00:00:07.555
+History. What should the business view
+reveal?
+
+00:00:08.200 --> 00:00:12.967
+Two real local Temporal workflows produce
+five visible business and failure rows,
+
+00:00:12.967 --> 00:00:15.557
+with two successful notifications
+collapsed.
+
+00:00:16.200 --> 00:00:21.058
+In the approved case, a synthetic decision
+records one local file effect. A failed
+
+00:00:21.058 --> 00:00:24.198
+notification remains visible, despite
+handled errors.
+
+00:00:25.200 --> 00:00:29.702
+In the declined case, no effect activity
+runs. The failed notification remains
+
+00:00:29.702 --> 00:00:32.703
+visible. Successful auxiliary steps can be
+revealed.
+
+00:00:33.200 --> 00:00:37.590
+Each selected receipt links to native
+events. All fifty-two event details
+
+00:00:37.590 --> 00:00:41.198
+matched exports, and five receipts
+persisted across restart.
+
+00:00:42.200 --> 00:00:45.981
+Thirty runtime assertions, two tamper
+controls, and nineteen browser links
+
+00:00:45.981 --> 00:00:50.119
+passed. This offline projection neither
+replaces Temporal history nor establishes
+
+00:00:50.119 --> 00:00:50.681
+compliance.
